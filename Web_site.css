@@ -1,0 +1,359 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+.top-bar{
+    display: grid;
+    height: 50px;
+    margin-bottom: 50px;
+    align-items: center;
+    grid-template-columns: 30% 30% 40%;
+    background-color: rgb(1, 39, 109);
+    font-size: 13px;
+    color: white;
+} 
+.contact_info{
+    display: flex;
+    gap: 10px;
+}
+.Info-Block{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    background-color: rgb(1, 1, 90);
+    color: white;
+    justify-content: center;
+}
+.Hospital-info{
+    text-align: center;
+}
+.Hospital-info h1{
+    font-weight: bold;
+}
+.info-num{
+    display:flex;
+    font-size: 15px;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 100px;
+}
+.Image-block{
+    position: relative;
+    color: white;
+    background-color: white;
+}
+.centered{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 35px;
+  font-weight: bold;
+  color: white;
+  transform: translate(-50%, -50%);
+}
+.First-img{
+    height: 400px;
+    width: 100%;
+} 
+.About-Block{
+    display: grid;
+    margin-top: 10px;
+    margin-bottom: 100px;
+    grid-template-columns: 50% 50%;
+}
+.points ul{
+    list-style: none;
+}
+.points ul li{
+    background-color: white;
+    gap: 200px;
+}
+.about-us button{
+    height: 40px;
+    width: 100px;
+    background-color: rgb(78, 102, 235);
+    border-radius: 50px;
+}
+.Secound-images-block{
+    position: relative;
+    width: fit-content;
+    margin-left: 350px;
+}
+.image-top{
+    width: 300px;
+    border-radius: 10px;
+    display: block;
+} 
+.image-bottom{
+  width: 150px;
+  border-color: white;
+  position: absolute;
+  bottom: -80px;
+  left: -60px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background: white;
+}
+.health-section{
+  text-align: center;
+  padding: 60px 20px;
+  background-color: white;
+}
+.health-section h2{
+  font-size: 28px;
+  color: rgb(25, 25, 83);
+  margin-bottom: 40px;
+} 
+.card-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.health-card{
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.health-card .icon{
+  font-size: 30px;
+  color: rgb(56, 56, 202);
+  margin-bottom: 15px;
+}
+.health-card h4{
+  margin-bottom: 10px;
+  color: rgb(18, 18, 73);
+  font-weight: bold;
+}
+.health-card p{
+  font-size: 14px;
+  color: grey;
+  margin-bottom: 15px;
+}
+.plus-icon i{
+  font-size: 16px;
+  color: rgb(79, 79, 230);
+  background-color: white;
+  border-radius: 50%;
+  padding: 5px;
+  border: 1px solid blue;
+}
+.NavBar{ 
+    display: grid;
+    grid-template-columns: 50% 40% 10%;
+    height: 60px;
+    width: 200;
+    font-size: 20px; 
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 10px;
+    color: white;
+    cursor: pointer;
+} 
+.logo{
+    margin-left: 30px;
+    margin-top: 15px;
+    font-style: bold;
+    align-items: center;
+    justify-content: center;
+} 
+.USH_logo{
+    display: flex;
+    color: blue;
+    font-size: 25px;
+    font-weight: bold;
+    justify-content: center;
+}
+.NavBar ul{
+    display: flex;
+    color: black;
+    list-style: none;
+}
+.NavBar ul li{
+    width: 100px;
+    text-align: center;
+} 
+.NavBar button{
+    width: 120px;
+    background-color: rgb(0, 0, 255);
+}
+.hm:hover{
+    text-transform: capitalize;
+    transform: scale(1.5);
+    transform: rotate(360deg);
+    color: blue
+}
+.chooseus{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    background-color: rgb(10, 10, 212);
+    color: white;
+    justify-content: center;
+} 
+.whyus h2{
+    align-items: center;
+    margin-left: 50px;
+    margin-top: 60px;
+    font-size: 30px;
+    font-weight: bold;
+} 
+.whyus p{
+    margin-left: 50px;
+    margin-right: 60px;
+    font-size: 15px;
+}
+.dr-info{
+    display:flex;
+    font-size: 15px;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 100px;
+} 
+.chooseus-image{
+    position: relative;
+    color: white;
+    background-color: white;
+}
+.Feature-image{
+    height: 400px;
+    width: 100%;
+}  
+.Doctor{
+    margin-top: 50px;
+    text-align: center;
+    align-items: center;
+}
+.dr-team{
+    display: flex;
+}
+figure{
+    border-style: groove;
+}
+.teams{
+    height: 300px;
+    width: 100%;
+}
+.dr-team p{
+    color: blue;
+}
+.Appointment{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    margin-top: 30px;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+.Appointment-details{
+    text-align: center;
+}
+.Appointment-details h3{
+    font-size: 24px;
+    text-align: start;
+} 
+.Appointment-details p{
+    font-size: 15px;
+    text-align: start;
+} 
+.Appointment-details .calls{
+    border-style: hidden;
+    width: 270px;
+    border-radius: 5px;
+    background-color: rgb(166, 217, 236);
+}
+.Appointment-details .emails{
+    border-style: hidden;
+    width: 270px;
+    border-radius: 5px;
+    background-color: rgb(166, 217, 236);
+}
+.calls p{
+    text-align: center;
+}
+.Booking-form{
+  flex: 1;
+  min-width: 300px;
+  background-color: rgb(15, 164, 223);
+  padding: 25px;
+  border-radius: 10px;
+}
+form .form-row{
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+form input, form select, form textarea{
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid rgb(184, 182, 182);
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+form textarea{
+  width: 95%;
+}
+form button{
+  width: 100%;
+  padding: 12px;
+  background-color: rgb(3, 57, 128);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.Footer{
+    padding: 10px;
+    font-style: bold;
+    font-size: 60px;
+    color: white;
+    margin-top: 50px;
+    background-color: rgb(16, 4, 83);
+}
+.Footer_Block{
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 25px;
+  font-style: bold;
+  justify-content: space-around;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.Footer_Box ul{
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+.Footer_Box ul li{
+    margin: 10px 0;
+    font-size: 15px;
+}
+.Footer_Box ul li i{
+    margin-right: 10px;
+} 
+.Footer_Box .mail{
+    width: 150px;
+    height: 50px;
+    display: flex;
+}
+.Footer_Box button{
+    height: 57px;
+    width: 200px;
+    background-color: rgb(47, 47, 221);
+    border-bottom-right-radius: 25px;
+    border-top-right-radius: 25px;
+}
+.footericons ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    justify-content: start;
+    margin-left: 100px;
+}
+.footericons ul li{
+    font-size: 15px;
+}
+.footericons ul li i{
+    margin-right: 10px;
+}
